@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ขั้นตอนการตั้งค่าเครือข่าย - Cisco Packet Tracer</title>
+    <style>
+        :root {
+            --primary-color: #005A9C;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+            --card-bg: #fff;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .step-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary-color);
+        }
+        .step-number {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: bold;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+        .step-title {
+            margin-top: 0;
+            color: #222;
+            font-size: 1.5rem;
+        }
+        .step-desc {
+            margin-bottom: 20px;
+            color: #555;
+        }
+        .step-image {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            display: block;
+            margin-bottom: 15px;
+        }
+        .code-block {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            overflow-x: auto;
+            margin-bottom: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>คู่มือการตั้งค่าเครือข่าย</h1>
+        <p>แสดงขั้นตอนการทำงานบน Cisco Packet Tracer แบบ Step-by-Step</p>
+    </header>
+
+    <div class="container">
+
+        <div class="step-card">
+            <span class="step-number">ขั้นตอนที่ 1</span>
+            <h2 class="step-title">การติดตั้งโมดูลให้กับ Router (Physical View)</h2>
+            <p class="step-desc">เพิ่มโมดูล (เช่น WIC-2T) ให้กับ Router เพื่อเพิ่มพอร์ต Serial สำหรับการเชื่อมต่อแบบ WAN</p>
+            <img src="images/0-1.png" alt="Router Physical View" class="step-image">
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">ขั้นตอนที่ 2</span>
+            <h2 class="step-title">ภาพรวมการเชื่อมต่อและสถานะอุปกรณ์</h2>
+            <p class="step-desc">ตรวจสอบการเชื่อมต่อระหว่างอุปกรณ์ต่างๆ เช่น การเชื่อมต่อระหว่าง Router กับ Switch และ PC</p>
+            <img src="images/1.png" alt="Network Topology" class="step-image">
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">ขั้นตอนที่ 3</span>
+            <h2 class="step-title">ตรวจสอบสถานะพอร์ตและใส่หมายเลข IP ให้ PC</h2>
+            <p class="step-desc">ดูข้อมูลรายละเอียดของพอร์ตต่างๆ บน Switch/Router ทั้งสถานะ Up/Down, VLAN และ MAC Address</p>
+            <img src="images/2-3.png" alt="Port Status Detail" class="step-image">
+            <img src="images/2-1.png" alt="Port Status and IP" class="step-image">
+            <img src="images/2-2.png" alt="Port Status Detail" class="step-image">
+        </div>
+        <div class="step-card">
+            <span class="step-number">ขั้นตอนที่ 4</span>
+            <h2 class="step-title">สร้าง VLAN บนสวิต</h2>
+            <p class="step-desc">สร้าง VLAN บน Switch โดยกำหนดชื่อ VLAN และหมายเลข VLAN ที่ต้องการ</p>
+            <img src="images/0-2-1.png" alt="VLAN Creation" class="step-image">
+            <img src="images/0-2-2.png" alt="VLAN Creation Detail" class="step-image">
+            <img src="images/0-2-3.png" alt="VLAN Creation Final" class="step-image">
+                </div>
+
+        <div class="step-card">
+            <span class="step-number">ขั้นตอนที่ 5</span>
+            <h2 class="step-title">ตั้งค่า VLAN บน Router</h2>
+            <p class="step-desc">ตั้งค่า VLAN บน Router โดยใช้ GUI หรือ Command Line Interface (CLI)</p>
+            <img src="images/5-1-1.jpg" alt="Router GUI Serial Config" class="step-image">
+            <img src="images/5-2.png" alt="Router GUI Config Detail" class="step-image">
+                        <div class="code-block">
+Router(config)# int f0/0.1<br>
+Router(config-subif)# encapsulation dot1q 2<br>
+Router(config-subif)# ip address 194.168.2.1 255.255.255.0<br>
+Router(config-subif)# exit
+            </div>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">ขั้นตอนที่ 6</span>
+            <h2 class="step-title">การตั้งค่า Serial Interface บน Router</h2>
+            <p class="step-desc">ตั้งค่า Serial Interface บน Router โดยกำหนด IP Address ให้พอร์ต Serial</p>
+            <img src="images/4-1-1.png" alt="CLI Subinterface Config" class="step-image">
+            <img src="images/4-1-2.png" alt="CLI Subinterface Config" class="step-image">
+            <img src="images/4-1.png" alt="CLI Subinterface Config" class="step-image">
+            <img src="images/4-2.png" alt="CLI Subinterface Config Detail" class="step-image">
+
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">ขั้นตอนที่ 7</span>
+            <h2 class="step-title">การตั้งค่า Static Routes</h2>
+            <p class="step-desc">กำหนดเส้นทางให้ Router รู้จัก Network ปลายทาง โดยระบุ Network, Mask และ Next Hop</p>
+            <img src="images/6-1.png" alt="Static Routes Setup" class="step-image">
+            <img src="images/6-2.png" alt="Static Routes Setup Detail" class="step-image">
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Network Config Lab Tutorial</p>
+    </footer>
+
+</body>
+</html>
